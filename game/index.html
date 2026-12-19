@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amberwing — Island Circuit</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #10141c; overflow: hidden; }
+  #stage { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; background: radial-gradient(120% 90% at 50% 30%, #1b2434 0%, #0b0f16 70%); }
+  canvas#game { display: block; box-shadow: 0 18px 60px rgba(0,0,0,.55); border-radius: 6px; cursor: crosshair; }
+  #fallback { color: #d8e2f0; font-family: "Segoe UI", system-ui, sans-serif; text-align: center; padding: 2rem; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <noscript><div id="fallback">Amberwing needs JavaScript to fly.</div></noscript>
+</div>
+<script type="module" src="js/boot.js"></script>
+</body>
+</html>
